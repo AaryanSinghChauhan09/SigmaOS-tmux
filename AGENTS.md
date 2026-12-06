@@ -1,0 +1,24 @@
+# AGENTS — SigmaOS-tmux
+
+SigmaOS component: **SigmaOS-tmux**.
+
+Automated agents working on this component must:
+- Maintain bash compatibility (POSIX sh where possible).
+- Keep all code and documentation SigmaOS-native.
+- Follow SOLID, DRY, KISS, YAGNI principles.
+- Run `bash -n sigmaos-tmux` to verify syntax before committing.
+- Keep `COMPONENT.toml`, `README.md` (`## See Also`), and `tools-sigmaos.sh` up to date.
+
+## Build & Test
+
+```sh
+bash -n sigmaos-tmux
+./sigmaos-tmux --help
+```
+
+## Rules
+
+- GPL-3.0-or-later license.
+- No hardcoded secrets — env vars or secret manager only.
+- Fail-fast errors; secure defaults. Mutating commands require sudo.
+- Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
