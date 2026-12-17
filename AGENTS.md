@@ -22,3 +22,7 @@ bash -n sigmaos-tmux
 - No hardcoded secrets — env vars or secret manager only.
 - Fail-fast errors; secure defaults. Mutating commands require sudo.
 - Component manifest: `COMPONENT.toml`. Interconnect: `tools-sigmaos.sh`.
+
+## Repository Skill
+
+- Read `.agents/skills/sigmaos-tmux-maintenance/SKILL.md` before changing code, tests, manifests, or documentation.
