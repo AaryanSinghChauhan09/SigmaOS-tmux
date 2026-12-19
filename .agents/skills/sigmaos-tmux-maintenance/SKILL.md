@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tmux-maintenance
-description: Maintain SigmaOS-tmux (sigmaos): tmux session manager — ls/new/attach/kill/send/capture.
+description: "Maintain SigmaOS-tmux (sigmaos): tmux session manager — ls/new/attach/kill/send/capture."
 ---
 
 # SigmaOS-tmux Maintenance & Parity Skill
