@@ -1,12 +1,11 @@
 # Changelog
 
-All notable changes to `SigmaOS-tmux` are documented in this file.
-
-The format is based on Keep a Changelog, and this project adheres to
-Semantic Versioning for its component contract.
-
-## [Unreleased]
+## Unreleased
 
 ### Added
 
-- Initial SigmaOS component implementation: tmux session manager — ls/new/attach/kill/send/capture.
+- initial tmux component (2026-12-06, `1900cf7`)
+
+### Changed
+
+- tools-sigmaos.sh: replace stub with working interconnect tool (2026-12-08, `4668145`)
