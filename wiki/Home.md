@@ -4,7 +4,7 @@ tmux session manager — ls/new/attach/kill/send/capture.
 
 ## Overview
 
-`SigmaOS-tmux` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-tmux` — tmux session manager — ls/new/attach/kill/send/capture. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, tested code, and SigmaOS identity only.
 
