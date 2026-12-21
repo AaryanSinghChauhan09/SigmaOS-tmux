@@ -8,7 +8,7 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-tmux
 - **Description:** tmux session manager — ls/new/attach/kill/send/capture.
-- **Implementation:** Shell tool(s): sigmaos-tmux
+- **Implementation:** shell tool(s): `sigmaos-tmux`
 - **Language:** shell · **Maturity:** Stable
 - **Tests:** `tests/` present · **CI workflows:** 1
 - **Last commit:** docs: sync AGENTS.md skills and add missing wiki Home.md (2026-12-20)
