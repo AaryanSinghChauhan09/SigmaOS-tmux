@@ -23,7 +23,7 @@ Exit code: 0 ok, 1 usage, 2 tmux missing.
 
 ## Test evidence
 
-bash -n clean; graceful missing-tmux path
+bash -n clean; verified against tmux stub (ls/new/info/send/sendl/capture/kill + name validation)
 
 ## Quick start
 
@@ -39,7 +39,7 @@ bash -n clean; graceful missing-tmux path
 ## Build & Test
 
 ```sh
-bash -n sigmaos-tmux
+bash -n clean; verified against tmux stub (ls/new/info/send/sendl/capture/kill + name validation)
 ./sigmaos-tmux
 ```
 

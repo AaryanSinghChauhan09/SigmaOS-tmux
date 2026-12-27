@@ -23,5 +23,5 @@ depends_on = []
 
 [maturity]
 status = "Stable"
-test_evidence = "bash -n clean; graceful missing-tmux path"
+test_evidence = "bash -n clean; verified against tmux stub (all commands, name validation, JSON output)"
 next_milestone = ""

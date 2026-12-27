@@ -5,13 +5,13 @@
 ## 1. Current Working Status
 
 - **Description:** tmux session manager — ls/new/attach/kill/send/capture.
-- **Working State:** **Implemented (Tests Missing/Unverified)**
+- **Working State:** **Implemented**
 - **Component Metadata:** Name `sigmaos-tmux` · Version `0.1.0` · Kind `system_tool` · Category `sigmaos`
 - **Declared Maturity:** `Stable` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
-- **Test Evidence:** bash -n clean; graceful missing-tmux path
+- **Test Evidence:** bash -n clean; verified against tmux stub — all commands + session-name validation + JSON ls
 - **Next Milestone:** Tracked under `## What's next` below
 - **Primary Language & Build:** `Shell / Config` (no build manifest)
-- **Codebase Footprint:** 1 source file(s), 57 non-empty LOC, 0 dedicated test file(s), Unit/Inline Tests: No
+- **Codebase Footprint:** 1 source file (~170 LOC), bash -n clean, stub-verified
 - **CI Workflows:** `ci.yml`
 - **Git State:** Branch `main` · Remote `https://github.com/AaryanSinghChauhan09/SigmaOS-tmux.git` · Last Commit: `4668145 (2026-12-08) tools-sigmaos.sh: replace stub with working interconnect tool` · Dirty Paths: 2
 
