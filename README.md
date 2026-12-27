@@ -2,7 +2,7 @@
 
 - **Description:** tmux session manager — ls/new/attach/kill/send/capture.
 - **Kind:** system_tool
-- **Language:** Shell · **Maturity:** Stable
+- **Language:** shell · **Maturity:** Stable
 - **Implementation:** shell tool(s): `sigmaos-tmux`
 - **Tests:** `tests/` present
 - **Provides:** `terminal`
@@ -10,20 +10,23 @@
 ## CLI
 
 ```
-sigmaos-tmux ls                 List sessions (attached mark)
+sigmaos-tmux ls [--json]        List sessions (attached mark)
   sigmaos-tmux new [NAME]         Create session (default: main)
   sigmaos-tmux attach [NAME]      Attach to session
   sigmaos-tmux kill [NAME]        Kill session (default: current)
-  sigmaos-tmux send NAME KEYS...  Send keys to a session
+  sigmaos-tmux send NAME KEYS...  Send keys + Enter to session
+  sigmaos-tmux sendl NAME TEXT    Send literal text (no key parsing)
   sigmaos-tmux capture NAME [-N LINES]  Capture pane content
+  sigmaos-tmux info NAME          Windows/panes/activity detail
   -h, --help                      Show this help
 
-Exit code: 0 ok, 1 usage, 2 tmux missing.
+Env: SIGMAOS_TMUX_SESSION — default session name.
+Exit code: 0 ok, 1 usage/bad name, 2 tmux missing / no session.
 ```
 
 ## Test evidence
 
-bash -n clean; verified against tmux stub (ls/new/info/send/sendl/capture/kill + name validation)
+bash -n clean; verified against tmux stub (all commands, name validation, JSON output)
 
 ## Quick start
 
@@ -39,7 +42,7 @@ bash -n clean; verified against tmux stub (ls/new/info/send/sendl/capture/kill +
 ## Build & Test
 
 ```sh
-bash -n clean; verified against tmux stub (ls/new/info/send/sendl/capture/kill + name validation)
+bash -n sigmaos-tmux
 ./sigmaos-tmux
 ```
 
