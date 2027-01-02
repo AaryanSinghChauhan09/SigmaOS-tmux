@@ -1,6 +1,7 @@
 ## SigmaOS-tmux
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-tmux — Development Plan
 - [tmux_Wiki](tmux_Wiki.md) — SigmaOS-tmux Component Wiki
 
 ## Fleet
